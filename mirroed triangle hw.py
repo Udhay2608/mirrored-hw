@@ -1,7 +1,9 @@
+def print_mirrored_triangle(height):
+    for i in range(1, height + 1):
+        spaces = height - i
+        stars = i
+        print(' ' * spaces + '*' * stars)
 
-rows = int(input("Enter the number of rows: "))
+print_mirrored_triangle(5)
 
-for i in range(1, rows + 1):
-    print(" " * (rows - i), end="")
-    print("*" * i)
 
